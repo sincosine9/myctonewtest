@@ -1,0 +1,5 @@
+module components
+Card 1.0 Card.qml
+PrimaryButton 1.0 PrimaryButton.qml
+ChangeRecordCard 1.0 ChangeRecordCard.qml
+TimelineItem 1.0 TimelineItem.qml
